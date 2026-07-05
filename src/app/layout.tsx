@@ -20,22 +20,22 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Muhammad Atif Khattak | Advocate High Court | Peshawar',
-  description: 'Professional Lawyer in Peshawar providing legal consultation, litigation, tax law, civil law, criminal law, corporate legal advisory, and court representation.',
-  keywords: 'Muhammad Atif Khattak, Advocate High Court, Peshawar Lawyer, Tax Practitioner Peshawar, Legal Advisor Secretariat KPK, Peshawar Advocate, Legal Services Peshawar, Civil Secretariat Lawyer',
-  authors: [{ name: 'Muhammad Atif Khattak' }],
-  creator: 'Muhammad Atif Khattak',
+  title: 'Advocate Javeria Durrani | Professional Legal Consultant | Peshawar',
+  description: 'Professional Lawyer in Peshawar providing legal consultation, litigation, family law, civil law, criminal law, service law, customs and tax court representation.',
+  keywords: 'Advocate Javeria Durrani, Advocate High Court Peshawar, Female Lawyer Peshawar, Family Lawyer Peshawar, Civil Suits Peshawar, Peshawar High Court, Service Law Peshawar, Legal Services Peshawar',
+  authors: [{ name: 'Advocate Javeria Durrani' }],
+  creator: 'Advocate Javeria Durrani',
   openGraph: {
-    title: 'Muhammad Atif Khattak | Advocate High Court | Peshawar',
-    description: 'Professional Lawyer in Peshawar providing legal consultation, litigation, tax law, civil law, criminal law, corporate legal advisory, and court representation.',
-    url: 'https://atifkhattak.com',
-    siteName: 'Muhammad Atif Khattak Portfolio',
+    title: 'Advocate Javeria Durrani | Professional Legal Consultant | Peshawar',
+    description: 'Professional Lawyer in Peshawar providing legal consultation, litigation, family law, civil law, criminal law, service law, customs and tax court representation.',
+    url: 'https://javeriadurrani.com',
+    siteName: 'Advocate Javeria Durrani Portfolio',
     images: [
       {
-        url: '/atif-khattak.jpg',
-        width: 600,
-        height: 600,
-        alt: 'Muhammad Atif Khattak - Advocate High Court',
+        url: '/javeria-3.jpg',
+        width: 771,
+        height: 1024,
+        alt: 'Advocate Javeria Durrani - Professional Legal Consultant',
       },
     ],
     locale: 'en_PK',
@@ -43,9 +43,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Muhammad Atif Khattak | Advocate High Court | Peshawar',
-    description: 'Professional Lawyer in Peshawar providing legal consultation, litigation, tax law, civil law, criminal law, corporate legal advisory, and court representation.',
-    images: ['/atif-khattak.jpg'],
+    title: 'Advocate Javeria Durrani | Professional Legal Consultant | Peshawar',
+    description: 'Professional Lawyer in Peshawar providing legal consultation, litigation, family law, civil law, criminal law, service law, customs and tax court representation.',
+    images: ['/javeria-3.jpg'],
   },
   robots: {
     index: true,
@@ -58,16 +58,16 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'Person',
-      '@id': 'https://atifkhattak.com/#person',
-      'name': 'Muhammad Atif Khattak',
-      'jobTitle': 'Advocate High Court & Tax Practitioner',
+      '@id': 'https://javeriadurrani.com/#person',
+      'name': 'Advocate Javeria Durrani',
+      'jobTitle': 'Advocate High Court & Legal Consultant',
       'worksFor': {
         '@type': 'LegalService',
-        'name': 'Muhammad Atif Khattak Chambers'
+        'name': 'Advocate Javeria Durrani Chambers'
       },
-      'image': 'https://atifkhattak.com/atif-khattak.jpg',
-      'description': 'Professional Advocate High Court in Peshawar, specializing in litigation, taxation, civil, criminal and corporate legal advice.',
-      'url': 'https://atifkhattak.com',
+      'image': 'https://javeriadurrani.com/javeria-3.jpg',
+      'description': 'Professional Advocate High Court in Peshawar, specializing in litigation, civil suits, family law, criminal defense, service law and taxation.',
+      'url': 'https://javeriadurrani.com',
       'address': {
         '@type': 'PostalAddress',
         'addressLocality': 'Peshawar',
@@ -77,8 +77,8 @@ const jsonLd = {
     },
     {
       '@type': 'LegalService',
-      'name': 'Muhammad Atif Khattak Chambers',
-      'image': 'https://atifkhattak.com/atif-khattak.jpg',
+      'name': 'Advocate Javeria Durrani Chambers',
+      'image': 'https://javeriadurrani.com/javeria-3.jpg',
       'address': {
         '@type': 'PostalAddress',
         'addressLocality': 'Peshawar High Court, Peshawar',

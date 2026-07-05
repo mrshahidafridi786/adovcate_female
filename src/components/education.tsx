@@ -30,11 +30,11 @@ const EDUCATION_ITEMS = [
   },
   {
     category: 'Specialization',
-    title: 'Tax Practitioner Certification',
-    institution: 'Federal Board of Revenue (FBR)',
-    period: 'Registered Practitioner',
+    title: 'Family & Civil Law Advocacy',
+    institution: 'Judicial Academies & Bar Panels',
+    period: 'Consultant Practitioner',
     icon: BookOpen,
-    details: 'Officially certified and registered with FBR to advise clients on federal income tax, provincial sales tax, KPRA filings, corporate audits, and appellate actions.',
+    details: 'Specialized training and research in Family Law, Civil Procedure Code (CPC), gender protections, and Child Custody guidelines under Pakistani statutes.',
   },
 ];
 

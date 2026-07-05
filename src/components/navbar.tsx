@@ -22,7 +22,7 @@ export default function Navbar() {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    setMounted(true);
+    setTimeout(() => setMounted(true), 0);
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
 
@@ -80,7 +80,7 @@ export default function Navbar() {
           </div>
           <div>
             <span className="block font-serif text-lg font-bold tracking-wider text-primary-navy dark:text-white uppercase transition-colors group-hover:text-accent-gold">
-              M. Atif Khattak
+              Javeria Durrani
             </span>
             <span className="block text-[10px] tracking-[0.2em] font-medium text-slate-500 dark:text-accent-gold/80 uppercase">
               Advocate High Court

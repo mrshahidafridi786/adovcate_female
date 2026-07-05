@@ -1,36 +1,36 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Briefcase, Landmark, ShieldCheck, Scale, Award } from 'lucide-react';
+import { Briefcase, Landmark, Scale, Award } from 'lucide-react';
 
 const EXPERIENCES = [
-  {
-    role: 'Panel Advocate',
-    organization: 'Board of Intermediate & Secondary Education (BISE) Peshawar',
-    period: '2019 - Present',
-    icon: Landmark,
-    details: 'Serving as standing legal counsel. Actively representing BISE Peshawar in educational service matters, administrative appeals, and regulatory litigation before district courts and the Peshawar High Court.',
-  },
-  {
-    role: 'Legal Advisor',
-    organization: 'All Employees Coordination Council, Civil Secretariat KPK',
-    period: '2021 - Present',
-    icon: Award,
-    details: 'Providing strategic advisory services to civil service panels. Meticulously vetting civil servant regulations, representing service tribunal matters, and drafting representation structures.',
-  },
   {
     role: 'Independent Practicing Lawyer',
     organization: 'Peshawar High Court & District Courts',
     period: '2018 - Present',
     icon: Scale,
-    details: 'Managing a diverse trial and appellate litigation catalog. Representing private and commercial clients in property suits, constitutional writs, civil injunctions, and criminal defense trials.',
+    details: 'Managing a diverse trial and appellate litigation catalog. Representing private and corporate clients in property inheritance suits, family law disputes, civil lawsuits, and criminal defense trials.',
   },
   {
-    role: 'Registered Tax Practitioner',
-    organization: 'Federal Board of Revenue (FBR) & KP Revenue Authority',
-    period: '2018 - Present',
+    role: 'Guest Speaker & Legal Consultant',
+    organization: 'Youth Awareness & Development Organization (YADO)',
+    period: '2021 - Present',
+    icon: Award,
+    details: 'Addressing public seminars and sessions on digital safety, online harassment, and cybercrime laws, providing legal clarity and empowering youth with knowledge of cyber laws in Peshawar.',
+  },
+  {
+    role: 'Weekly Legal Radio Presenter',
+    organization: 'Pakhtunkhwa Radio FM 92.2 Peshawar',
+    period: '2022 - Present',
+    icon: Landmark,
+    details: 'Hosting and presenting live interactive legal advisory programs. Answering public queries and clarifying regulations on family laws, partition suits, landlord-tenant litigation, and civil procedures.',
+  },
+  {
+    role: 'Customs, Minerals & Service Consultant',
+    organization: 'Provincial Tribunals & Revenue Authority',
+    period: '2019 - Present',
     icon: Briefcase,
-    details: 'Assisting corporate and private entities with taxation advisory. Drafting compliance forms, auditing tax positions, and filing appeals before commissioners and FBR tribunals.',
+    details: 'Assisting corporate clients and private entities with customs compliance, minerals licenses, and service rules, representing clients before provincial tribunals and revenue appellate boards.',
   },
 ];
 

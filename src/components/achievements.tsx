@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Scale, Award, Landmark, DollarSign, ShieldAlert, CheckCircle, ShieldCheck, Briefcase } from 'lucide-react';
+import { Scale, Award, Landmark, DollarSign, ShieldCheck, Briefcase } from 'lucide-react';
 
 const ACHIEVEMENTS = [
   {

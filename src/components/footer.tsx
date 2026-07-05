@@ -48,7 +48,7 @@ export default function Footer() {
             </div>
             <div>
               <span className="block font-serif text-lg font-bold tracking-wider uppercase text-white">
-                M. Atif Khattak
+                Javeria Durrani
               </span>
               <span className="block text-[10px] tracking-[0.2em] font-medium text-accent-gold/80 uppercase">
                 Advocate High Court
@@ -56,12 +56,12 @@ export default function Footer() {
             </div>
           </div>
           <p className="text-xs text-slate-400 leading-relaxed font-sans max-w-sm">
-            Providing expert legal consultation, courtroom representation, tax advisory, and institutional legal counsel. Committed to delivering professional integrity and favorable outcomes.
+            Providing trusted legal representation in Civil, Criminal, Family, Property, Service, Taxation, Customs, and Constitutional matters with professionalism and dedication.
           </p>
           {/* Social Icons */}
           <div className="flex items-center gap-3 pt-2">
             <a
-              href="https://wa.me/923339136195"
+              href="https://wa.me/923339136195?text=Hello%20Advocate%20Javeria%20Durrani,%20I%20would%20like%20to%20schedule%20a%20legal%20consultation."
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded bg-white/5 hover:bg-accent-gold/10 hover:text-accent-gold transition-colors text-slate-400"
@@ -79,7 +79,7 @@ export default function Footer() {
               <Linkedin className="w-4 h-4" />
             </a>
             <a
-              href="mailto:advocate.atifkhattak@gmail.com"
+              href="mailto:advocate.javeria.durrani@gmail.com"
               className="p-2 rounded bg-white/5 hover:bg-accent-gold/10 hover:text-accent-gold transition-colors text-slate-400"
               title="Email Office"
             >
@@ -135,27 +135,27 @@ export default function Footer() {
           <ul className="space-y-2.5 text-xs text-slate-400 font-sans">
             <li>
               <a href="#services" onClick={(e) => handleNavClick(e, '#services')} className="hover:text-accent-gold transition-colors">
-                Civil Disputes Litigation
+                Civil Suits & Litigation
               </a>
             </li>
             <li>
               <a href="#services" onClick={(e) => handleNavClick(e, '#services')} className="hover:text-accent-gold transition-colors">
-                Criminal Trial Defense
+                Criminal Trial & Appeals
               </a>
             </li>
             <li>
               <a href="#services" onClick={(e) => handleNavClick(e, '#services')} className="hover:text-accent-gold transition-colors">
-                Federal/Provincial Taxation
+                Family Law & Divorce
               </a>
             </li>
             <li>
               <a href="#services" onClick={(e) => handleNavClick(e, '#services')} className="hover:text-accent-gold transition-colors">
-                Corporate Contract Drafting
+                Property & Inheritance Law
               </a>
             </li>
             <li>
               <a href="#services" onClick={(e) => handleNavClick(e, '#services')} className="hover:text-accent-gold transition-colors">
-                BISE Educational Advocacy
+                Service Law & Tribunals
               </a>
             </li>
           </ul>
@@ -179,8 +179,8 @@ export default function Footer() {
             </li>
             <li className="flex items-center gap-2.5">
               <Mail className="w-4 h-4 text-accent-gold shrink-0" />
-              <a href="mailto:advocate.atifkhattak@gmail.com" className="hover:text-accent-gold transition-colors truncate">
-                advocate.atifkhattak@gmail.com
+              <a href="mailto:advocate.javeria.durrani@gmail.com" className="hover:text-accent-gold transition-colors truncate">
+                advocate.javeria.durrani@gmail.com
               </a>
             </li>
           </ul>
@@ -191,7 +191,7 @@ export default function Footer() {
       {/* Footer Bottom copyright */}
       <div className="max-w-7xl mx-auto px-6 border-t border-slate-800/80 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] text-slate-500 font-sans font-semibold tracking-wider uppercase">
         <div>
-          © {new Date().getFullYear()} Muhammad Atif Khattak. All Rights Reserved.
+          © {new Date().getFullYear()} Advocate Javeria Durrani. All Rights Reserved.
         </div>
         <div className="flex items-center gap-1.5">
           <span>Designed with Professionalism</span>

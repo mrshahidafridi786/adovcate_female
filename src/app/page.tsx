@@ -5,6 +5,7 @@ import Experience from '@/components/experience';
 import Education from '@/components/education';
 import Skills from '@/components/skills';
 import Achievements from '@/components/achievements';
+import MediaGallery from '@/components/media-gallery';
 import WhyChooseMe from '@/components/why-choose-me';
 import Testimonials from '@/components/testimonials';
 import FAQ from '@/components/faq';
@@ -20,6 +21,7 @@ export default function Home() {
       <Education />
       <Skills />
       <Achievements />
+      <MediaGallery />
       <WhyChooseMe />
       <Testimonials />
       <FAQ />

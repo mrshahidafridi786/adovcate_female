@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence, useScroll, useSpring } from 'framer-motion';
-import { ArrowUp, Phone, MessageSquare } from 'lucide-react';
+import { ArrowUp, Phone } from 'lucide-react';
 
 export default function FloatingActions() {
   const [showScrollTop, setShowScrollTop] = useState(false);
@@ -33,7 +33,7 @@ export default function FloatingActions() {
       <div className="fixed bottom-6 right-6 z-40 flex flex-col gap-3">
         {/* WhatsApp Button */}
         <motion.a
-          href="https://wa.me/923339136195?text=Hello%20Advocate%20Atif%20Khattak,%20I%20would%20like%20to%20schedule%20a%20legal%20consultation."
+          href="https://wa.me/923339136195?text=Hello%20Advocate%20Javeria%20Durrani,%20I%20would%20like%20to%20schedule%20a%20legal%20consultation."
           target="_blank"
           rel="noopener noreferrer"
           initial={{ scale: 0, opacity: 0 }}

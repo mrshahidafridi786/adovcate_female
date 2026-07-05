@@ -2,85 +2,64 @@
 
 import { motion, Variants } from 'framer-motion';
 import { 
-  Scale, Shield, DollarSign, Building2, Home, Users, FileText, 
-  MessageSquareCode, Gavel, FileCheck, FileSignature, Landmark, Briefcase, ShoppingBag, GraduationCap 
+  Scale, Shield, Users, Home, Building2, Briefcase, Landmark, DollarSign 
 } from 'lucide-react';
 
 const SERVICES = [
   {
-    title: 'Civil Law',
+    title: 'Civil Law & Litigation',
     icon: Scale,
-    description: 'Representation in civil suits, property disputes, execution petitions, recovery suits, and appellate matters.',
+    description: 'Protecting civil liberties and handling disputes before trial and appellate courts.',
+    subServices: ['Civil Rights Litigation', 'Civil Suits & Injunctions', 'Recovery Suits', 'Appellate Advocacy'],
   },
   {
-    title: 'Criminal Law',
+    title: 'Criminal Law & Defense',
     icon: Shield,
-    description: 'Aggressive trial defense, bail petitions, criminal appeals, and advisory services on penal code matters.',
+    description: 'Providing aggressive defense representation, protecting fundamental constitutional rights.',
+    subServices: ['Bail Petitions', 'Trial Representation', 'Appeals & Revisions', 'Procedural Defense'],
   },
   {
-    title: 'Tax Law',
-    icon: DollarSign,
-    description: 'Filing returns, tax audits, representation before FBR/KPRA tribunals, corporate tax advisory, and compliance.',
-  },
-  {
-    title: 'Corporate Law',
-    icon: Building2,
-    description: 'Company registration (SECP), partnership agreements, legal audits, corporate governance, and commercial disputes.',
-  },
-  {
-    title: 'Property Law',
-    icon: Home,
-    description: 'Verification of registry deeds, land acquisition, lease agreements, partition suits, and tenancy disputes.',
-  },
-  {
-    title: 'Family Law',
+    title: 'Family Law & Domestic Relations',
     icon: Users,
-    description: 'Handling divorce (Khula), child custody disputes, maintenance claims, and inheritance distribution rights.',
+    description: 'Handling sensitive domestic matters with empathy, confidentiality, and legal precision.',
+    subServices: ['Divorce Matters', 'Khula (Separation)', 'Child Custody Disputes', 'Maintenance Claims'],
   },
   {
-    title: 'Constitutional Matters',
-    icon: FileText,
-    description: 'Filing writ petitions before the Peshawar High Court for violation of fundamental rights and government rules.',
+    title: 'Property & Inheritance Law',
+    icon: Home,
+    description: 'Resolving complex estate division, property verifications, and title challenges.',
+    subServices: ['Ownership Issues', 'Inheritance Distribution', 'Possession Cases', 'Partition Suits'],
   },
   {
-    title: 'Legal Consultation',
-    icon: MessageSquareCode,
-    description: 'Strategic advisory, risk analysis, legal opinions, and preventive legal health checks for corporate firms.',
+    title: 'Landlord & Tenant Litigation',
+    icon: Building2,
+    description: 'Securing interests in commercial and residential rental disputes and contracts.',
+    subServices: ['Eviction Litigation', 'Rent Assessment Claims', 'Lease Agreements & Disputes'],
   },
   {
-    title: 'Court Representation',
-    icon: Gavel,
-    description: 'Professional advocacy and representation before District Courts, Special Tribunals, and the High Court.',
-  },
-  {
-    title: 'Legal Documentation',
-    icon: FileCheck,
-    description: 'Drafting power of attorney, deeds, legal notices, replies, affidavits, and registration files.',
-  },
-  {
-    title: 'Contract Drafting',
-    icon: FileSignature,
-    description: 'Meticulous drafting and vetting of service agreements, NDA, MOU, JV agreements, and business vendor contracts.',
-  },
-  {
-    title: 'Labour Law',
-    icon: Landmark,
-    description: 'Representation in labour court, dispute resolution, drafting employment agreements, and salary claims.',
-  },
-  {
-    title: 'Consumer Protection',
-    icon: ShoppingBag,
-    description: 'Prosecution and defense before Consumer Courts for product liability, deficient services, and trade violations.',
-  },
-  {
-    title: 'Government Legal Advisory',
+    title: 'Service Law & Tribunals',
     icon: Briefcase,
-    description: 'Advising provincial government departments, municipal corporations, and administrative panels.',
+    description: 'Representing public and civil servants in service rights, suspensions, and promotions.',
+    subServices: [
+      'Promotion & Transfer Issues',
+      'Dismissal & Suspension Cases',
+      'Appointment Disputes',
+      'Pension & Retirement Benefits',
+      'Show Cause Notices',
+      'Tribunal Representation'
+    ],
   },
   {
-    title: 'BISE Legal Services',
-    icon: GraduationCap,
-    description: 'Representing educational boards, handling student disputes, service matters, and regulatory audits.',
+    title: 'Customs & Minerals Law',
+    icon: Landmark,
+    description: 'Advising on regulatory imports, tariffs, mining rights, and lease concessions.',
+    subServices: ['Customs Law & Appeals', 'Mines & Minerals Law', 'Regulatory Compliance & Licenses'],
+  },
+  {
+    title: 'Taxation Law & Audits',
+    icon: DollarSign,
+    description: 'Managing compliance and filing appeals before provincial and federal tax authorities.',
+    subServices: ['Income Tax Filings', 'Sales Tax Disputes', 'KPRA Matters', 'FBR Appeals & Audits'],
   },
 ];
 
@@ -111,7 +90,7 @@ export default function Services() {
             Expertise &amp; Practice
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary-navy dark:text-white mb-4">
-            Areas of Practice &amp; Services
+            Practice Areas &amp; Services
           </h2>
           <div className="w-12 h-1 bg-accent-gold mx-auto mb-4" />
           <p className="text-sm text-slate-500 dark:text-slate-400">
@@ -127,7 +106,7 @@ export default function Services() {
           viewport={{ once: true, margin: '-50px' }}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
         >
-          {SERVICES.map((service, index) => {
+          {SERVICES.map((service) => {
             const Icon = service.icon;
             return (
               <motion.div
@@ -148,13 +127,25 @@ export default function Services() {
                     {service.title}
                   </h3>
                   
-                  <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed font-sans mb-4">
+                  <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed font-sans mb-5">
                     {service.description}
                   </p>
+
+                  {/* Sub-services tags list */}
+                  <div className="flex flex-wrap gap-1.5 mb-2">
+                    {service.subServices.map((sub, idx) => (
+                      <span 
+                        key={idx} 
+                        className="text-[9px] font-sans font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 group-hover:bg-accent-gold/5 group-hover:text-accent-gold transition-colors duration-300"
+                      >
+                        {sub}
+                      </span>
+                    ))}
+                  </div>
                 </div>
 
-                <div className="text-[10px] tracking-wider uppercase font-semibold text-accent-gold opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300 flex items-center gap-1 mt-2">
-                  Request Case Review <span className="text-xs">→</span>
+                <div className="text-[10px] tracking-wider uppercase font-semibold text-accent-gold opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300 flex items-center gap-1 mt-4">
+                  Request Consultation <span className="text-xs">→</span>
                 </div>
               </motion.div>
             );

@@ -1,43 +1,48 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { ShieldCheck, Users, Lock, Target, MessageSquare, Award, Scale } from 'lucide-react';
+import { ShieldCheck, Users, Lock, Target, MessageSquare, Award, Scale, Landmark } from 'lucide-react';
 
 const REASONS = [
   {
-    title: 'Professional Integrity',
-    description: 'Operating under the highest ethical standards of the Pakistan Bar Council, ensuring honest legal counsel and transparency.',
-    icon: ShieldCheck,
+    title: 'Experienced Representation',
+    description: 'Offering deep courtroom experience and strategic litigation skills to navigate complex legal procedures successfully.',
+    icon: Scale,
   },
   {
-    title: 'Client-Centered Approach',
-    description: 'Prioritizing client concerns, explaining complex legal concepts clearly, and mapping custom courses of action.',
-    icon: Users,
-  },
-  {
-    title: 'Absolute Confidentiality',
-    description: 'Providing a secure shield for your corporate and personal affairs, protected by legal privilege rules.',
+    title: 'Confidential Consultation',
+    description: 'Every legal discussion, case file, and private document is protected by strict client-attorney privilege rules.',
     icon: Lock,
   },
   {
-    title: 'Strong Legal Strategy',
-    description: 'Drafting proactive, thorough case files based on comprehensive research, precedents, and regulatory codes.',
-    icon: Target,
+    title: 'Client-Centered Approach',
+    description: 'Prioritizing your concerns, keeping you updated at every phase, and alignment on expected legal outcomes.',
+    icon: Users,
+  },
+  {
+    title: 'Professional Court Representation',
+    description: 'Serving as a fierce, articulate advocate before the High Court, district courts, and regulatory tribunals.',
+    icon: Landmark,
   },
   {
     title: 'Transparent Communication',
-    description: 'Keeping you informed at every milestone—case filings, hearing dates, and billing parameters, with zero hidden costs.',
+    description: 'Providing regular updates on hearing schedules, document filings, and clear billing structures with zero hidden fees.',
     icon: MessageSquare,
   },
   {
-    title: 'Result-Oriented Services',
-    description: 'Driven to secure positive outcomes through trial advocacy, administrative representation, and skilled mediation.',
-    icon: Award,
+    title: 'Ethical Practice',
+    description: 'Operating under the highest standards of professional conduct, ensuring honest advice and realistic expectations.',
+    icon: ShieldCheck,
   },
   {
-    title: 'Extensive Court Experience',
-    description: 'Over 8 years representing complex civil, criminal, and tax suits before district and high courts in KP.',
-    icon: Scale,
+    title: 'Strategic Legal Advice',
+    description: 'Conducting thorough legal research and utilizing precedents to design proactive solutions for complex challenges.',
+    icon: Target,
+  },
+  {
+    title: 'Personalized Solutions',
+    description: 'Recognizing that every dispute is unique, we draft customized defense briefs tailored to your specific goals.',
+    icon: Award,
   },
 ];
 
@@ -53,40 +58,38 @@ export default function WhyChooseMe() {
             Our Commitment
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary-navy dark:text-white mb-4">
-            Why Choose Muhammad Atif Khattak
+            Why Choose Our Chambers
           </h2>
           <div className="w-12 h-1 bg-accent-gold mx-auto mb-4" />
           <p className="text-sm text-slate-500 dark:text-slate-400">
-            A practice grounded in professionalism, dedicated to providing strategic and secure advocacy for all clients.
+            A legal practice grounded in professionalism, dedicated to providing strategic and secure advocacy for all clients.
           </p>
         </div>
 
         {/* Reasons Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {REASONS.map((item, index) => {
             const Icon = item.icon;
-            const isLast = index === REASONS.length - 1;
             return (
               <motion.div
                 key={index}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.08 }}
-                className={`glass-card p-8 rounded-2xl border-slate-100 hover:border-accent-gold/30 hover:shadow-lg transition-all duration-300 relative group flex flex-col justify-between ${
-                  isLast ? 'md:col-span-2 lg:col-span-1' : ''
-                }`}
+                transition={{ duration: 0.5, delay: index * 0.05 }}
+                whileHover={{ y: -6 }}
+                className="glass-card p-6.5 rounded-2xl border-slate-100 hover:border-accent-gold/30 hover:shadow-lg transition-all duration-300 relative group flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-11 h-11 rounded-xl bg-accent-gold/10 flex items-center justify-center mb-6">
-                    <Icon className="w-5.5 h-5.5 text-accent-gold" />
+                  <div className="w-10.5 h-10.5 rounded-xl bg-accent-gold/10 flex items-center justify-center mb-5 group-hover:bg-accent-gold/20 transition-colors">
+                    <Icon className="w-5 h-5 text-accent-gold" />
                   </div>
                   
-                  <h3 className="font-serif text-lg font-bold text-primary-navy dark:text-white mb-3 group-hover:text-accent-gold transition-colors duration-300">
+                  <h3 className="font-serif text-base font-bold text-primary-navy dark:text-white mb-2.5 group-hover:text-accent-gold transition-colors duration-300">
                     {item.title}
                   </h3>
                   
-                  <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed font-sans">
+                  <p className="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed font-sans">
                     {item.description}
                   </p>
                 </div>

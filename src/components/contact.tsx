@@ -5,7 +5,7 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { motion, AnimatePresence } from 'framer-motion';
-import { MapPin, Phone, Mail, Clock, Send, CheckCircle2, ShieldCheck, Copy, Check } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, Send, CheckCircle2, Copy, Check } from 'lucide-react';
 
 const contactSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
@@ -33,6 +33,7 @@ export default function Contact() {
 
   const onSubmit = async (data: ContactFormValues) => {
     setIsSubmitting(true);
+    console.log('Form submission received:', data);
     // Simulate API request
     await new Promise((resolve) => setTimeout(resolve, 1500));
     setIsSubmitting(false);
@@ -42,7 +43,7 @@ export default function Contact() {
   };
 
   const copyEmail = () => {
-    navigator.clipboard.writeText('advocate.atifkhattak@gmail.com');
+    navigator.clipboard.writeText('advocate.javeria.durrani@gmail.com');
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2000);
   };
@@ -96,7 +97,7 @@ export default function Contact() {
                       Request Submitted Successfully
                     </h4>
                     <p className="text-xs text-slate-500 dark:text-slate-400 max-w-sm leading-relaxed">
-                      Thank you for contacting Advocate Atif Khattak. We will review your query and contact you within 24 hours.
+                      Thank you for contacting Advocate Javeria Durrani. We will review your query and contact you within 24 hours.
                     </p>
                   </motion.div>
                 ) : (
@@ -251,8 +252,8 @@ export default function Contact() {
                   <div className="flex-1">
                     <h4 className="text-[10px] tracking-widest font-bold uppercase text-slate-400 mb-1">Send Email</h4>
                     <div className="flex items-center justify-between gap-2">
-                      <a href="mailto:advocate.atifkhattak@gmail.com" className="text-xs font-semibold text-primary-navy dark:text-white hover:text-accent-gold transition-colors truncate">
-                        advocate.atifkhattak@gmail.com
+                      <a href="mailto:advocate.javeria.durrani@gmail.com" className="text-xs font-semibold text-primary-navy dark:text-white hover:text-accent-gold transition-colors truncate">
+                        advocate.javeria.durrani@gmail.com
                       </a>
                       <button
                         onClick={copyEmail}
@@ -282,31 +283,22 @@ export default function Contact() {
               </div>
             </motion.div>
 
-            {/* Google Map Premium Vector Placeholder */}
+            {/* Google Map Real Iframe Integration */}
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="glass-card h-48 rounded-3xl border-slate-100 dark:border-slate-800/80 shadow-md relative overflow-hidden flex flex-col justify-center items-center p-6 text-center"
+              className="glass-card h-64 rounded-3xl border-slate-100 dark:border-slate-800/80 shadow-md relative overflow-hidden"
             >
-              {/* Premium Vector Grid map background */}
-              <div className="absolute inset-0 opacity-[0.06] dark:opacity-[0.1] bg-grid-slate-400 pointer-events-none">
-                <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M0 20h300M0 50h300M0 80h300M0 110h300M0 140h300M0 170h300M50 0v200M100 0v200M150 0v200M200 0v200M250 0v200" stroke="currentColor" strokeWidth="0.5" />
-                  <circle cx="150" cy="90" r="40" fill="none" stroke="currentColor" strokeWidth="1" strokeDasharray="3,3" />
-                </svg>
-              </div>
-
-              <div className="w-10 h-10 rounded-full bg-accent-gold/10 flex items-center justify-center mb-3 relative z-10">
-                <MapPin className="w-5 h-5 text-accent-gold animate-bounce" />
-              </div>
-              <h4 className="font-serif text-sm font-bold text-primary-navy dark:text-white relative z-10">
-                Peshawar Chambers Location Map
-              </h4>
-              <p className="text-[10px] text-slate-500 dark:text-slate-400 max-w-xs mt-1 relative z-10 leading-relaxed">
-                Adjacent to the Peshawar High Court Building, Khyber Road, Peshawar Civil Lines.
-              </p>
+              <iframe
+                title="Peshawar High Court Chambers Location Map"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3306.9016335191295!2d71.55447781521743!3d34.02078658061448!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d91722880c5579%3A0xe4c3ffae7647ad2e!2sPeshawar%20High%20Court!5e0!3m2!1sen!2spk!4v1655000000000!5m2!1sen!2spk"
+                className="w-full h-full border-0 opacity-80 hover:opacity-100 transition-opacity duration-300"
+                allowFullScreen={false}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </motion.div>
           </div>
 

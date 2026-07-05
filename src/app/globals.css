@@ -2,8 +2,8 @@
 
 @theme {
   --color-primary-navy: #0F172A;
-  --color-accent-gold: #C9A227;
-  --color-gold-glow: #DFB83F;
+  --color-accent-gold: #D4AF37;
+  --color-gold-glow: #F3D066;
   --color-text-dark: #1E293B;
   --color-success-emerald: #10B981;
   
@@ -17,10 +17,10 @@
   
   @keyframes gold-glow {
     0%, 100% {
-      box-shadow: 0 0 5px rgba(201, 162, 39, 0.2), 0 0 15px rgba(201, 162, 39, 0.1);
+      box-shadow: 0 0 5px rgba(212, 175, 55, 0.2), 0 0 15px rgba(212, 175, 55, 0.1);
     }
     50% {
-      box-shadow: 0 0 20px rgba(201, 162, 39, 0.4), 0 0 35px rgba(201, 162, 39, 0.2);
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.4), 0 0 35px rgba(212, 175, 55, 0.2);
     }
   }
   @keyframes float-animation {
@@ -43,7 +43,7 @@
   --card-bg: rgba(255, 255, 255, 0.85);
   --card-border: rgba(15, 23, 42, 0.06);
   --primary-navy: #0F172A;
-  --accent-gold: #C9A227;
+  --accent-gold: #D4AF37;
   --nav-bg: rgba(248, 250, 252, 0.8);
 }
 
@@ -51,9 +51,9 @@
   --background: #090D16;
   --foreground: #F8FAFC;
   --card-bg: rgba(15, 23, 42, 0.55);
-  --card-border: rgba(201, 162, 39, 0.12);
+  --card-border: rgba(212, 175, 55, 0.12);
   --primary-navy: #F8FAFC;
-  --accent-gold: #DFB83F;
+  --accent-gold: #F3D066;
   --nav-bg: rgba(9, 13, 22, 0.8);
 }
 
@@ -113,7 +113,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Gold text gradient */
 .text-gold-gradient {
-  background: linear-gradient(135deg, #F3D066 0%, #C9A227 50%, #9A7715 100%);
+  background: linear-gradient(135deg, #F9E29B 0%, #D4AF37 50%, #A37F1A 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }

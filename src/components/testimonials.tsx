@@ -6,27 +6,27 @@ import { Star, ChevronLeft, ChevronRight, Quote } from 'lucide-react';
 
 const TESTIMONIALS = [
   {
-    name: 'Tariq Mahmood',
-    role: 'Executive Director, Peshawar Retail Group',
-    review: 'Advocate Atif Khattak resolved a complex tax audit issue for our retail group with FBR. His grasp of KP revenue laws and FBR procedural codes is outstanding. He saved us from unjustified penal assessments.',
+    name: 'Zobia Bibi',
+    role: 'Private Client, Peshawar',
+    review: 'Advocate Javeria Durrani guided me through a highly stressful child custody and Khula case. Her compassionate approach, clear legal explanation, and exceptional courtroom confidence secured a safe and favorable resolution for my family.',
     stars: 5,
   },
   {
     name: 'Sajjad Ahmad Khan',
-    role: 'General Secretary, KPK Secretariats Alliance',
-    review: 'Mr. Atif acted as legal advisor for our union writ in the High Court regarding employee scales. His command over administrative service rules and persuasive argument won us our relief.',
+    role: 'General Secretary, KPK Secretariat Association',
+    review: 'Ms. Javeria represented our civil servants in a complex promotion and illegal suspension dispute before the service tribunal. Her command of service regulations and convincing advocacy won us full relief.',
     stars: 5,
   },
   {
     name: 'Dr. Maria Yusuf',
     role: 'Associate Professor, Peshawar',
-    review: 'I approached Advocate Atif regarding a complicated family property partition suit. He showed tremendous professionalism, maintained strict confidentiality, and settled the dispute through strategic mediation.',
+    review: 'I approached Advocate Javeria regarding a complicated family inheritance division and property partition suit. She showed absolute professionalism, maintained strict confidentiality, and settled the dispute through expert courtroom representation.',
     stars: 5,
   },
   {
-    name: 'Aimal Khan Khattak',
-    role: 'CEO, Khattak & Sons Logistics',
-    review: 'We retain Mr. Atif for drafting and vetting our transport and labor contracts. His legal advisory is highly preventative, helping us avoid disputes before they ever reach the courtroom.',
+    name: 'Kashif Amin',
+    role: 'Managing Director, Khyber Logistics Ltd',
+    review: 'We retained Ms. Javeria for a customs tariff appeal and tax dispute with KPRA. Her thorough filing and strategic legal representation before the appellate board were exceptional, saving our business from heavy assessments.',
     stars: 5,
   },
 ];
@@ -92,7 +92,7 @@ export default function Testimonials() {
 
                 {/* Review text */}
                 <blockquote className="text-base sm:text-lg md:text-xl font-medium text-slate-700 dark:text-slate-200 leading-relaxed font-sans mb-8 text-center md:text-left italic">
-                  "{TESTIMONIALS[index].review}"
+                  &ldquo;{TESTIMONIALS[index].review}&rdquo;
                 </blockquote>
 
                 {/* Author Info */}

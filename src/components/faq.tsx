@@ -2,28 +2,28 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Minus, HelpCircle } from 'lucide-react';
+import { Plus, Minus } from 'lucide-react';
 
 const FAQS = [
   {
-    question: 'How can I book a consultation with Advocate Atif Khattak?',
-    answer: 'You can book a consultation by filling out the contact form on this website, clicking the floating WhatsApp button to chat instantly, or calling our Peshawar chambers directly at +92 333 9136195. Our team will coordinate a time.',
+    question: 'How can I book a consultation with Advocate Javeria Durrani?',
+    answer: 'You can book a consultation by filling out the contact form on this website, clicking the floating WhatsApp button to chat instantly, or calling our chambers directly at +92 333 9136195. Our team will coordinate a suitable time for you.',
   },
   {
     question: 'Which legal matters do you handle?',
-    answer: 'We provide comprehensive litigation and advisory services covering Civil Law (property, partition, recovery), Criminal Law (bail, defense appeals), Corporate Law (SECP company registration, contract drafting), Tax Law (FBR returns, KPRA audits, appeals), and Constitutional writ petitions.',
+    answer: 'We provide comprehensive legal representation and consultation covering Civil Suits, Criminal Law (bail, trials, and appeals), Family Law (divorce, Khula, child custody), Property & Inheritance division, Landlord-tenant eviction litigation, Service Law (civil servant promotions and suspensions), Customs, Minerals licensing, and Tax disputes before tribunals.',
   },
   {
     question: 'Do you provide online or remote consultations?',
-    answer: 'Yes, we conduct remote consultations via WhatsApp video, Google Meet, or Zoom. This is particularly helpful for corporate clients, organizations outside Peshawar, and overseas Pakistanis needing regional representation.',
+    answer: 'Yes, we conduct remote consultations via WhatsApp video call, Google Meet, or Zoom. This is helpful for corporate clients, individuals located outside Peshawar, and overseas Pakistanis seeking legal counsel in KP.',
   },
   {
     question: 'What documents should I bring to my initial consultation?',
-    answer: 'To help us evaluate your position effectively, please bring all relevant notices, court summons, registry deeds, contracts, tax notifications, and correspondence. A brief written summary or timeline of your dispute is also highly useful.',
+    answer: 'Please bring all relevant documents, including court summons, police notices (FIRs), registry deeds, lease agreements, administrative show-cause notices, or department correspondence. A brief chronological summary of your case is also highly useful.',
   },
   {
     question: 'Do you represent clients outside Peshawar?',
-    answer: 'Yes, while our primary chambers are in Peshawar, we represent corporate clients, government secretariats, and private individuals before tribunals and courts across Khyber Pakhtunkhwa, as well as appellate boards in Islamabad.',
+    answer: 'Yes, while our main chambers are based adjacent to the Peshawar High Court, we represent corporate clients, civil servants, and private individuals in courts and tribunals across Khyber Pakhtunkhwa and before federal appellate boards in Islamabad.',
   },
 ];
 

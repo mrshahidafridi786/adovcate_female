@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Scale, Target, Shield, Compass } from 'lucide-react';
+import { Target, Shield, Compass, Award, HeartHandshake } from 'lucide-react';
 
 interface CounterProps {
   value: number;
@@ -51,55 +51,63 @@ export default function About() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
-          {/* Left Graphic details */}
-          <div className="lg:col-span-5 order-2 lg:order-1">
+          {/* Left Column: Image with premium presentation */}
+          <div className="lg:col-span-5 order-2 lg:order-1 flex justify-center">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="glass-card p-8 rounded-2xl border-accent-gold/20 shadow-xl relative overflow-hidden group"
+              className="relative w-72 h-96 sm:w-80 sm:h-[420px] md:w-[350px] md:h-[450px] group cursor-pointer"
             >
-              {/* Crest background accent */}
-              <div className="absolute -right-16 -bottom-16 opacity-[0.03] dark:opacity-[0.05] group-hover:scale-110 transition-transform duration-700">
-                <Scale className="w-64 h-64 text-accent-gold" />
+              {/* Soft background shape */}
+              <div className="absolute inset-2 bg-gradient-to-tr from-accent-gold via-accent-gold/10 to-transparent rounded-2xl animate-pulse-slow pointer-events-none" />
+              
+              {/* Gold border glow */}
+              <div className="absolute inset-0 rounded-2xl border border-accent-gold/20 animate-gold-glow pointer-events-none" />
+
+              {/* Professional image containers */}
+              <div className="w-[95%] h-[95%] mx-auto mt-2.5 rounded-2xl overflow-hidden border-2 border-slate-100 dark:border-slate-800 shadow-xl relative z-10">
+                <img
+                  src="/javeria-1.jpg"
+                  alt="Advocate Javeria Durrani speaking at a panel discussion"
+                  className="w-full h-full object-cover scale-[1.03] group-hover:scale-[1.10] transition-transform duration-700"
+                />
+                
+                {/* Visual Overlay on hover */}
+                <div className="absolute inset-0 bg-gradient-to-t from-primary-navy/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
               </div>
 
-              <div className="w-12 h-12 rounded-xl bg-accent-gold/10 flex items-center justify-center mb-6">
-                <Scale className="w-6 h-6 text-accent-gold" />
-              </div>
-
-              <h3 className="font-serif text-2xl font-bold text-primary-navy dark:text-white mb-4">
-                Professional Advocacy
-              </h3>
-              <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6 font-sans">
-                My approach to legal counsel is built on three pillars: unwavering integrity, meticulous strategic planning, and aggressive pursuit of positive results. With deep courtroom familiarity and a wide legal command, I serve clients throughout KPK and beyond.
-              </p>
-
-              <div className="space-y-4">
-                <div className="flex items-start gap-3">
-                  <div className="w-5 h-5 rounded-full bg-accent-gold/10 flex items-center justify-center mt-1">
-                    <div className="w-2.5 h-2.5 rounded-full bg-accent-gold" />
-                  </div>
-                  <div>
-                    <h4 className="text-xs font-semibold uppercase tracking-wider text-primary-navy dark:text-white mb-1">High Court Practice</h4>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">Licensed to represent clients before the Peshawar High Court in critical disputes.</p>
-                  </div>
+              {/* Floating Tag: High Court Licensed */}
+              <motion.div
+                initial={{ opacity: 0, y: 15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: 0.3 }}
+                className="absolute -bottom-4 -right-4 z-20 glass-card px-4 py-2.5 rounded-xl flex items-center gap-2 shadow-lg border border-accent-gold/30"
+              >
+                <Award className="w-4.5 h-4.5 text-accent-gold" />
+                <div className="text-left">
+                  <span className="block text-[8px] uppercase tracking-wider text-slate-400 font-bold">Licensed by</span>
+                  <span className="block text-[10px] font-bold text-primary-navy dark:text-white">KP Bar Council</span>
                 </div>
-                <div className="flex items-start gap-3">
-                  <div className="w-5 h-5 rounded-full bg-accent-gold/10 flex items-center justify-center mt-1">
-                    <div className="w-2.5 h-2.5 rounded-full bg-accent-gold" />
-                  </div>
-                  <div>
-                    <h4 className="text-xs font-semibold uppercase tracking-wider text-primary-navy dark:text-white mb-1">Corporate &amp; Advisory</h4>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">Acting counsel to institutions, secretariats, and tax entities on commercial safety.</p>
-                  </div>
-                </div>
-              </div>
+              </motion.div>
+
+              {/* Floating Tag: Client protection */}
+              <motion.div
+                initial={{ opacity: 0, y: -15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: 0.4 }}
+                className="absolute -top-4 -left-4 z-20 glass-card px-4 py-2 rounded-xl flex items-center gap-2 shadow-lg border border-accent-gold/20"
+              >
+                <HeartHandshake className="w-4 h-4 text-emerald-500" />
+                <span className="text-[10px] font-bold text-primary-navy dark:text-white">Client-First Approach</span>
+              </motion.div>
             </motion.div>
           </div>
 
-          {/* Right Text details */}
+          {/* Right Text Details */}
           <div className="lg:col-span-7 order-1 lg:order-2">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -111,13 +119,13 @@ export default function About() {
                 Biography
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl font-bold text-primary-navy dark:text-white mb-6">
-                About Muhammad Atif Khattak
+                About Advocate Javeria Durrani
               </h2>
               <p className="text-slate-600 dark:text-slate-300 mb-6 leading-relaxed font-sans text-base">
-                Muhammad Atif Khattak is a highly respected, multi-disciplinary practicing lawyer in Peshawar, specializing in litigation, civil disputes, criminal defence, taxation matters, and corporate advisory. He serves as a Panel Advocate at the Board of Intermediate and Secondary Education (BISE) Peshawar and represents civil servants as the Legal Advisor to the All Employees Coordination Council, Civil Secretariat KPK.
+                Advocate Javeria Durrani is a dedicated, highly respected legal professional providing comprehensive legal services in Peshawar. She represents individuals, families, employees, landlords, tenants, and businesses while maintaining the highest parameters of professionalism, absolute confidentiality, and client-focused representation.
               </p>
               <p className="text-slate-600 dark:text-slate-300 mb-8 leading-relaxed font-sans text-base">
-                With a deep understanding of regional regulations and an extensive litigation history at the High Court, he serves individuals, corporations, and public sector associations with strategic wisdom and professional diligence.
+                With a robust history of trial advocacy and deep knowledge of judicial precedents, she is licensed to practice before the High Court and district courts. Known for her analytical precision, she represents clients across civil rights, family litigation, services disputes, customs, property inheritance issues, and tax tribunal matters.
               </p>
             </motion.div>
 
@@ -135,7 +143,7 @@ export default function About() {
                   <h4 className="font-serif text-base font-bold text-primary-navy dark:text-white">Our Mission</h4>
                 </div>
                 <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed font-sans">
-                  To deliver exceptional, goal-oriented representation with absolute confidentiality and ethical practice.
+                  To deliver expert legal representation with absolute commitment, defending client rights with integrity and detail.
                 </p>
               </motion.div>
 
@@ -151,7 +159,7 @@ export default function About() {
                   <h4 className="font-serif text-base font-bold text-primary-navy dark:text-white">Our Vision</h4>
                 </div>
                 <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed font-sans">
-                  To act as a beacon of legal trust and security, empowering clients with legal shield solutions in Pakistan.
+                  To create a trusted legal sanctuary, simplifying court procedures and providing a strategic shield for our clients.
                 </p>
               </motion.div>
 
@@ -167,7 +175,7 @@ export default function About() {
                   <h4 className="font-serif text-base font-bold text-primary-navy dark:text-white">Core Values</h4>
                 </div>
                 <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed font-sans">
-                  Unbending professionalism, absolute transparency, confidentiality, and fierce courtroom representation.
+                  Absolute confidentiality, client-centered approach, strategic defense, and transparent ethical court advocacy.
                 </p>
               </motion.div>
             </div>
@@ -184,19 +192,19 @@ export default function About() {
               </span>
             </div>
             <div>
-              <Counter value={550} suffix="+" />
+              <Counter value={600} suffix="+" />
               <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                 Cases Handled
               </span>
             </div>
             <div>
-              <Counter value={400} suffix="+" />
+              <Counter value={450} suffix="+" />
               <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                 Satisfied Clients
               </span>
             </div>
             <div>
-              <Counter value={12} suffix="+" />
+              <Counter value={15} suffix="+" />
               <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                 Organizations Served
               </span>
